@@ -1,0 +1,22 @@
+{
+  "name": "demoblaze-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript QA automation for DemoBlaze",
+  "scripts": {
+    "test": "PLAYWRIGHT_BROWSERS_PATH=./.playwright-browsers playwright test",
+    "test:ui": "PLAYWRIGHT_BROWSERS_PATH=./.playwright-browsers playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:regression": "PLAYWRIGHT_BROWSERS_PATH=./.playwright-browsers playwright test tests/ui/regression.spec.ts",
+    "test:headed": "PLAYWRIGHT_BROWSERS_PATH=./.playwright-browsers playwright test --headed",
+    "test:debug": "PLAYWRIGHT_BROWSERS_PATH=./.playwright-browsers playwright test --debug",
+    "postinstall": "PLAYWRIGHT_BROWSERS_PATH=./.playwright-browsers playwright install chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "dotenv": "^16.5.0",
+    "typescript": "^5.8.3"
+  }
+}
